@@ -1,43 +1,57 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#07111f"><title>Squad 2 | BIT-CT I-AI Tech Connect</title>
+<meta name="theme-color" content="#10091f"><title>Squad 2 | BIT-CT I-A1 Tech Connect</title>
 <style>
-:root{--bg:#07111f;--panel:#10243a;--cyan:#35e0e8;--blue:#4d8dff;--violet:#9b7bff;--ink:#f3f8ff;--muted:#a7b8ca}
+:root{--bg:#10091f;--panel:#21133a;--cyan:#d7b7ff;--blue:#a78bfa;--violet:#8b5cf6;--ink:#fbf7ff;--muted:#c2b4d8;--line:rgba(219,190,255,.2);--glow:0 0 34px rgba(167,139,250,.25)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 15%,#12304a 0,transparent 30%),radial-gradient(circle at 90% 30%,#2a1d53 0,transparent 30%),var(--bg);color:var(--ink);font-family:system-ui,Arial,sans-serif}
 body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.13;background-image:linear-gradient(#7bb5d0 1px,transparent 1px),linear-gradient(90deg,#7bb5d0 1px,transparent 1px);background-size:38px 38px}
-nav{position:sticky;top:0;z-index:5;background:#07111fe8;backdrop-filter:blur(15px);padding:15px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #35e0e844}
-.brand{font-weight:950;letter-spacing:.08em}.brand b{color:var(--cyan)}nav a,.btn{color:var(--ink);text-decoration:none;border:1px solid #35e0e899;border-radius:30px;padding:11px 17px;font-weight:800}
+nav{position:sticky;top:0;z-index:5;background:#10091fe8;backdrop-filter:blur(15px);padding:15px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c4a1ff44}
+.brand{font-weight:950;letter-spacing:.08em}.brand b{color:var(--cyan)}nav a,.btn{color:var(--ink);text-decoration:none;border:1px solid #c4a1ff99;border-radius:30px;padding:11px 17px;font-weight:800}
 .hero{padding:75px 8%;min-height:600px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:25px}
-.tag{display:inline-block;color:var(--cyan);border:1px solid #35e0e855;padding:10px 15px;border-radius:30px;font-size:12px;font-weight:900;letter-spacing:.15em}
-h1{font-size:clamp(48px,8vw,96px);line-height:.92;letter-spacing:-.07em;margin:25px 0}h1 span{display:block;color:var(--cyan);text-shadow:0 0 28px #35e0e855}
-.hero p{font-size:18px;line-height:1.8;color:var(--muted);max-width:620px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn.primary{background:linear-gradient(100deg,var(--cyan),#8cf0d4);color:#061321;border:0}
-.device{margin:auto;width:min(100%,410px);padding:15px;border:1px solid #35e0e899;border-radius:22px;background:linear-gradient(140deg,#153b58,#0b1728);box-shadow:0 25px 75px #0009,0 0 35px #35e0e833;animation:float 4s ease-in-out infinite;transform:rotate(-3deg)}
-.screen{background:#06111e;border-radius:13px;padding:22px;min-height:260px}.dots{color:#aef36b;letter-spacing:8px}.terminal{font:13px monospace;color:var(--cyan);margin:25px 0 15px}.line{height:9px;border-radius:8px;margin:15px 0;background:linear-gradient(90deg,var(--cyan),var(--blue),var(--violet),transparent);animation:glow 2s ease-in-out infinite alternate}.line:nth-child(3){width:75%}.line:nth-child(4){width:88%}.line:nth-child(5){width:60%}
-.marquee{background:var(--cyan);color:#061321;padding:13px;overflow:hidden;white-space:nowrap;font-weight:950;letter-spacing:.17em}.marquee span{display:inline-block;animation:slide 22s linear infinite}
-section.content{background:#f5f8fc;color:#111c2d;padding:75px 6%}.kicker{color:#7960d6;font-size:12px;letter-spacing:.2em;font-weight:950}h2{font-size:clamp(34px,5vw,56px);margin:12px 0;letter-spacing:-.05em}.intro{color:#64748b;line-height:1.7;max-width:700px}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.stat{background:white;border:1px solid #e0e7ef;padding:15px 20px;border-radius:16px;min-width:145px}.stat strong{display:block;font-size:27px;color:#7058d5}.stat small{color:#64748b}
+.tag{display:inline-block;color:var(--cyan);border:1px solid #c4a1ff55;padding:10px 15px;border-radius:30px;font-size:12px;font-weight:900;letter-spacing:.15em}
+h1{font-size:clamp(48px,8vw,96px);line-height:.92;letter-spacing:-.07em;margin:25px 0}h1 span{display:block;color:var(--cyan);text-shadow:0 0 28px #c4a1ff55}
+.hero p{font-size:18px;line-height:1.8;color:var(--muted);max-width:620px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn.primary{background:linear-gradient(100deg,var(--cyan),#e0c7ff);color:#130b24;border:0}
+.device{margin:auto;width:min(100%,410px);padding:15px;border:1px solid #c4a1ff99;border-radius:22px;background:linear-gradient(140deg,#2b1b4a,#0b1728);box-shadow:0 25px 75px #0009,0 0 35px #c4a1ff33;animation:float 4s ease-in-out infinite;transform:rotate(-3deg)}
+.screen{background:#130b24;border-radius:13px;padding:22px;min-height:260px}.dots{color:#aef36b;letter-spacing:8px}.terminal{font:13px monospace;color:var(--cyan);margin:25px 0 15px}.line{height:9px;border-radius:8px;margin:15px 0;background:linear-gradient(90deg,var(--cyan),var(--blue),var(--violet),transparent);animation:glow 2s ease-in-out infinite alternate}.line:nth-child(3){width:75%}.line:nth-child(4){width:88%}.line:nth-child(5){width:60%}
+.marquee{background:var(--cyan);color:#130b24;padding:13px;overflow:hidden;white-space:nowrap;font-weight:950;letter-spacing:.17em}.marquee span{display:inline-block;animation:slide 22s linear infinite}
+section.content{background:#f8f4ff;color:#111c2d;padding:75px 6%}.kicker{color:#9b72e8;font-size:12px;letter-spacing:.2em;font-weight:950}h2{font-size:clamp(34px,5vw,56px);margin:12px 0;letter-spacing:-.05em}.intro{color:#64748b;line-height:1.7;max-width:700px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.stat{background:white;border:1px solid #e0e7ef;padding:15px 20px;border-radius:16px;min-width:145px}.stat strong{display:block;font-size:27px;color:#8b5cf6}.stat small{color:#64748b}
 .controls{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}.filter{border:1px solid #d8e0e8;border-radius:25px;background:white;padding:11px 17px;color:#536174;font-weight:800}.filter.active{background:#111b2d;color:white}.search{flex:1;min-width:220px;padding:13px 17px;border:1px solid #d8e0e8;border-radius:25px;font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e1e7ee;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px #14233b10;animation:rise .6s both;transition:.25s}.card:hover{transform:translateY(-8px);box-shadow:0 20px 35px #14233b22}
-.cardtop{height:130px;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 75% 20%,#35e0e899,transparent 30%),linear-gradient(135deg,#182f52,#6b52a7)}.number{font-size:65px;font-weight:950;color:white}.status{position:absolute;right:12px;top:12px;background:white;border-radius:20px;padding:7px 10px;font-size:10px;font-weight:950;color:#17243a}
-.cardbody{padding:20px}.label{font-size:11px;color:#765bd4;font-weight:950;letter-spacing:.16em}.card h3{font-size:19px;margin:9px 0}.topic{color:#64748b;font-size:14px}.open{display:inline-block;margin-top:17px;color:#7058d5;font-weight:900}.open.disabled{color:#9aa5b1}
-.about{padding:70px 7%;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.about p{color:var(--muted);line-height:1.8}.aboutbox{border:1px solid #35e0e855;border-radius:22px;padding:30px;background:#10243a}.aboutbox strong{font-size:75px;color:var(--cyan)}
+.cardtop{height:130px;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 75% 20%,#c4a1ff99,transparent 30%),linear-gradient(135deg,#38245f,#7550b8)}.number{font-size:65px;font-weight:950;color:white}.status{position:absolute;right:12px;top:12px;background:white;border-radius:20px;padding:7px 10px;font-size:10px;font-weight:950;color:#17243a}
+.cardbody{padding:20px}.label{font-size:11px;color:#9b72e8;font-weight:950;letter-spacing:.16em}.card h3{font-size:19px;margin:9px 0}.topic{color:#64748b;font-size:14px}.open{display:inline-block;margin-top:17px;color:#8b5cf6;font-weight:900}.open.disabled{color:#9aa5b1}
+.about{padding:70px 7%;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.about p{color:var(--muted);line-height:1.8}.aboutbox{border:1px solid #c4a1ff55;border-radius:22px;padding:30px;background:#281747}.aboutbox strong{font-size:75px;color:var(--cyan)}
 footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid #ffffff20}footer b{color:var(--cyan)}
 @keyframes float{50%{transform:translateY(-14px) rotate(2deg)}}@keyframes glow{to{filter:brightness(1.6);transform:scaleX(.96);transform-origin:left}}@keyframes slide{to{transform:translateX(-50%)}}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding:55px 6%}.device{margin-top:25px}.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
 @media(max-width:560px){.grid{grid-template-columns:1fr}.hero{min-height:auto}.screen{min-height:210px}.stats{display:grid;grid-template-columns:1fr}.stat{min-width:0}nav{padding:12px 4%}.brand{font-size:12px}}
+
+/* Purple Circuit identity: luminous trace lines, pixel accents, and violet glass panels */
+.hero{position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;z-index:-1;right:3%;top:9%;width:38%;height:76%;border:1px solid rgba(196,161,255,.22);border-radius:48% 18% 48% 18%;transform:rotate(12deg);background:linear-gradient(145deg,rgba(139,92,246,.12),rgba(34,18,57,.04));box-shadow:inset 0 0 55px rgba(167,139,250,.1),0 0 55px rgba(139,92,246,.08)}
+.hero:after{content:"0101  ◇  1010  ◇  0011";position:absolute;right:5%;bottom:8%;color:rgba(225,205,255,.25);font:800 10px monospace;letter-spacing:.35em;transform:rotate(-8deg)}
+.card-top,.cardtop{background:radial-gradient(circle at 78% 18%,rgba(238,208,255,.65),transparent 19%),linear-gradient(135deg,#43236c,#7548a8 55%,#24133e)}
+.card-top:before,.cardtop:before{border-style:dotted;border-color:rgba(255,255,255,.55)}
+.card-top:after{border-radius:12px;transform:rotate(45deg);border-color:rgba(238,208,255,.45)}
+.stat strong{color:#8b5cf6}
+.filter.active,.filter:hover{background:#382052;border-color:#382052}
+.search:focus{border-color:#9b72e8;box-shadow:0 0 0 4px rgba(155,114,232,.14)}
+.btn.primary{background:linear-gradient(105deg,#d8baff,#a78bfa);color:#211033}
+.brand-icon{border-color:rgba(196,161,255,.65);background:linear-gradient(145deg,rgba(196,161,255,.25),rgba(139,92,246,.12));box-shadow:0 0 28px rgba(167,139,250,.22)}
+
 </style></head><body>
-<nav><div class="brand">⌘ SQUAD 2 <b>/ TECH CONNECT</b></div><a href="#gallery">Explore works ↗</a></nav>
-<header class="hero" id="home"><div><div class="tag">● BIT-CT I-AI · DIGITAL EXHIBITION</div>
-<h1>SQUAD 2 <span>TECH CONNECT.</span></h1><p>Twelve members. Twelve perspectives. One digital space. Explore our infographic presentations and discover ideas about computers, information technology, and communication.</p>
+<nav><div class="brand">⌘ SQUAD 2 <b>/ PURPLE CIRCUIT</b></div><a href="#gallery">Explore works ↗</a></nav>
+<header class="hero" id="home"><div><div class="tag">● BIT-CT I-A1 · DIGITAL EXHIBITION</div>
+<h1>SQUAD 2 <span>PURPLE CIRCUIT.</span></h1><p>Twelve members. Twelve perspectives. One digital space. Explore our infographic presentations and discover ideas about computers, information technology, and communication.</p>
 <div class="buttons"><a class="btn primary" href="#gallery">Explore the exhibition ↗</a><a class="btn" href="#about">About this project</a></div></div>
-<div class="device"><div class="screen"><div class="dots">● ● ●</div><div class="terminal">&gt; SQUAD_2.exe<br>&gt; BIT-CT I-AI<br>&gt; CONNECTING MEMBERS...</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><p style="font:12px monospace;color:#a7b8ca">Ideas powered by technology_</p></div></div></header>
+<div class="device"><div class="screen"><div class="dots">● ● ●</div><div class="terminal">&gt; SQUAD_2.exe<br>&gt; BIT-CT I-A1<br>&gt; CONNECTING MEMBERS...</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><p style="font:12px monospace;color:#a7b8ca">Ideas powered by technology_</p></div></div></header>
 <div class="marquee"><span>✦ CONNECT · CREATE · COMMUNICATE · SHARE IDEAS · EXPLORE TECHNOLOGY · CONNECT · CREATE · COMMUNICATE · SHARE IDEAS · &nbsp;</span></div>
 <section class="content" id="gallery"><div class="kicker">THE MAIN EVENT · 01</div><h2>Meet the creators.</h2><p class="intro">Choose a member to view their individual infographic presentation. Use the filters or search to find a specific work.</p>
 <div class="stats"><div class="stat"><strong id="total">12</strong><small>Squad members</small></div><div class="stat"><strong id="uploaded">0</strong><small>Works uploaded</small></div><div class="stat"><strong id="soon">12</strong><small>Coming soon</small></div></div>
 <div class="controls"><button class="filter active" data-filter="all">All members</button><button class="filter" data-filter="uploaded">Uploaded works</button><button class="filter" data-filter="soon">Coming soon</button><input class="search" id="search" placeholder="⌕ Search a member..." aria-label="Search a member"></div>
 <div class="grid" id="grid"></div></section>
-<section class="about" id="about"><div><div class="kicker">ABOUT THE PROJECT · 02</div><h2>Ideas powered by technology.</h2><p>This digital exhibition brings together the individual infographic outputs of Squad 2 from BIT-CT I-AI. It is a shared space to present what we have learned, communicate information creatively, and celebrate each member's work.</p></div><div class="aboutbox"><strong>12/12</strong><p>Different minds. Different ideas. Connected through technology. Explore every presentation in our digital gallery.</p><div style="font-size:40px">💻 🖥️ 📡 ⌨️ 🌐</div></div></section>
-<footer>Designed for <b>SQUAD 2 · TECH CONNECT</b> · BIT-CT I-AI</footer>
+<section class="about" id="about"><div><div class="kicker">ABOUT THE PROJECT · 02</div><h2>A different frequency. A shared signal.</h2><p>This digital exhibition brings together the individual infographic outputs of Squad 2 from BIT-CT I-A1. It is a shared space to present what we have learned, communicate information creatively, and celebrate each member's work.</p></div><div class="aboutbox"><strong>12/12</strong><p>Twelve minds on one creative network. Every infographic adds a new signal to our shared digital space. Explore every presentation in our digital gallery.</p><div style="font-size:40px">💻 🖥️ 📡 ⌨️ 🌐</div></div></section>
+<footer>Designed for <b>SQUAD 2 · PURPLE CIRCUIT</b> · BIT-CT I-A1</footer>
 <script>
 const MEMBERS = [
 {name: 'Mondejar, Janel M.', topic: "The 3 Essential Questions", link: ""},
